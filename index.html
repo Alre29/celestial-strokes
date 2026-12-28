@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celestial Strokes | Masterclass online de Hair Strokes con Silvia Morales</title>
+<meta name="description" content="Domina la técnica Hair Strokes de la mano de una campeona mundial. 4 meses de formación, mentoría y acompañamiento personalizado. Primer lanzamiento: febrero 2027.">
+<meta name="theme-color" content="#1c0609">
+<link rel="canonical" href="https://alre29.github.io/celestial-strokes/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CR">
+<meta property="og:url" content="https://alre29.github.io/celestial-strokes/">
+<meta property="og:title" content="Celestial Strokes | Online Masterclass 2027">
+<meta property="og:description" content="Domina la técnica Hair Strokes con Silvia Morales. 4 meses de formación y mentoría. Reserva con $200 USD.">
+<meta property="og:image" content="https://alre29.github.io/celestial-strokes/assets/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Silvia Morales, máster de Celestial Strokes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="assets/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400;font-display:swap;src:url(assets/bodoni-moda-italic.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:400 700;font-display:swap;src:url(assets/hanken-grotesk.woff2) format("woff2")}
+:root{
+  --noche:#1c0609;--vino:#3a0c13;--rojo:#8d1420;--rojo-vivo:#a51827;
+  --marfil:#fbeee0;--rosa:#e6c9c0;--oro:#e2b48c;
+  --display:"Bodoni Moda","Bodoni 72",Didot,serif;
+  --texto:"Hanken Grotesk","Segoe UI",sans-serif;
+  --margen:clamp(1.25rem,5vw,5rem);
+  --aire:clamp(5rem,11vw,9rem);
+  --salida:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:dark;scrollbar-color:var(--rojo) var(--noche);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--noche);color:var(--marfil);font:400 1.0625rem/1.6 var(--texto);overflow-x:clip}
+::selection{background:var(--oro);color:var(--noche)}
+h1,h2,h3,p,ul{margin:0;padding:0}
+ul{list-style:none}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.3em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--marfil);outline-offset:4px}
+h2{font:italic 400 clamp(2.25rem,5.2vw,4.25rem)/1.08 var(--display);letter-spacing:-.015em;font-variation-settings:"opsz" 30;text-wrap:balance}
+section{scroll-margin-top:4.5rem}
+.saltar{position:absolute;left:-999px;z-index:9;background:var(--marfil);color:var(--noche);padding:.75rem 1rem}
+.saltar:focus{left:1rem;top:1rem}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.75rem 2.25rem;background:var(--marfil);color:#5a0b15;font-weight:700;line-height:1.2;text-align:center;text-decoration:none;clip-path:polygon(1rem 0,100% 0,calc(100% - 1rem) 100%,0 100%);transition:background-color .25s,color .25s}
+.boton:hover{background:var(--oro);color:var(--noche)}
+.boton:active{background:var(--rosa)}
+/* the slanted shape clips an outer ring, so focus is drawn inside */
+.boton:focus-visible{outline:2px solid var(--rojo);outline-offset:-6px;background:#fff}
+
+.barra{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:2rem;height:4.25rem;padding-inline:var(--margen);background:var(--noche)}
+.marca{font:italic 400 clamp(1.125rem,5.6vw,1.375rem)/1 var(--display);text-decoration:none;margin-right:auto;white-space:nowrap}
+.barra nav{display:flex;gap:2rem}
+.barra nav a{text-decoration:none;padding-block:.75rem}
+.barra nav a:hover{text-decoration:underline;text-decoration-color:var(--oro)}
+.barra .boton{min-height:2.75rem;padding:.5rem 1.75rem;font-size:1rem}
+
+.portada{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:min(calc(100svh - 4.25rem),58rem);padding:2rem var(--margen) clamp(2.5rem,5vw,4.5rem);background:linear-gradient(#0000 62%,var(--noche) 100%),radial-gradient(90% 90% at 78% 30%,#57191d 0,var(--vino) 48%,var(--noche) 100%)}
+.foto{position:absolute;z-index:-1;right:0;top:0;height:100%;aspect-ratio:900/780;max-width:62vw;object-fit:cover;object-position:50% 0;-webkit-mask:linear-gradient(90deg,#0000 1%,#000 26%),linear-gradient(#000 66%,#0000 100%);mask:linear-gradient(90deg,#0000 1%,#000 26%),linear-gradient(#000 66%,#0000 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.titulo{font:italic 400 clamp(4rem,10.4vw,10rem)/.95 var(--display);letter-spacing:-.035em;font-variation-settings:"opsz" 26;width:max-content;max-width:100%}
+.titulo span{display:block}
+.titulo .cinta{margin:.12em 0 0 -.05em;padding:.42em 1.2em .42em 1.5em;background:linear-gradient(90deg,#74101c,var(--rojo-vivo) 50%,#74101c);clip-path:polygon(1.1em 0,100% 0,calc(100% - 1.1em) 100%,0 100%);font:italic 600 .29em/1 var(--texto);letter-spacing:0;display:flex;justify-content:space-between}
+.por{margin-top:1.25rem;font:italic 400 clamp(1.375rem,2.2vw,1.875rem)/1.2 var(--display);color:var(--oro);font-variation-settings:"opsz" 20}
+.por span{white-space:nowrap}
+.promesa{max-width:34rem;margin-top:.75rem;font-size:clamp(1.0625rem,1.4vw,1.25rem);line-height:1.5;text-wrap:pretty}
+.accion{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;margin-top:1.75rem}
+.accion p{color:var(--rosa);line-height:1.4}
+.accion strong{color:var(--marfil)}
+
+.trazos{position:relative;padding:var(--aire) var(--margen)}
+.trazos h2{max-width:24ch}
+.trazos>p{max-width:34rem;margin-top:1.5rem;color:var(--rosa);font-size:1.1875rem}
+.ceja{width:min(100%,76rem);margin:clamp(1rem,3vw,2.5rem) auto 0;overflow:visible}
+.ceja path{fill:var(--oro)}
+.meses{display:grid;grid-template-columns:repeat(4,1fr);width:min(100%,76rem);margin:1.5rem auto 0;border-top:1px solid #e2b48c66}
+.meses li{position:relative;padding-top:1.25rem;text-align:center;font-weight:600}
+.meses svg{position:absolute;top:-.5rem;left:calc(50% - .5rem)}
+.estrella{width:1rem;height:1rem;fill:var(--oro);flex:none}
+
+.incluye{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,7vw,7rem);padding:0 var(--margen) var(--aire);align-items:start}
+.incluye figure{margin:2.25rem 0 0}
+.incluye figure img{width:100%;height:auto}
+.incluye li{display:grid;grid-template-columns:1rem 1fr;gap:1.25rem;padding-block:1.5rem;border-bottom:1px solid #e2b48c40;font-size:1.1875rem;line-height:1.5;text-wrap:pretty}
+.incluye li:first-child{padding-top:.5rem}
+.incluye li:last-child{border:0}
+.incluye li .estrella{margin-top:.4em}
+
+.modalidades{background:linear-gradient(160deg,var(--rojo-vivo),#7a101b 55%,#5f0c16);clip-path:polygon(0 clamp(2rem,6vw,6rem),100% 0,100% calc(100% - clamp(2rem,6vw,6rem)),0 100%);padding:calc(var(--aire) + 3rem) var(--margen)}
+.planes{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(2.5rem,5vw,4.5rem)}
+.plan{display:flex;flex-direction:column;align-items:flex-start}
+.plan:first-child{padding-right:clamp(2rem,6vw,6rem)}
+.plan+.plan{padding-left:clamp(2rem,6vw,6rem);border-left:1px solid #fbeee059}
+.plan h3{font-weight:700;font-size:1.5rem;line-height:1.25}
+.precio{margin-top:1.25rem}
+.precio s{color:#f6d9d0;font-size:1.125rem}
+.precio strong{display:block;font:italic 400 clamp(3.5rem,7vw,6rem)/1 var(--display);font-variation-settings:"opsz" 24;letter-spacing:-.02em;font-variant-numeric:lining-nums}
+.precio small{font:600 1.125rem/1 var(--texto);letter-spacing:0;margin-left:.5rem}
+.precio span{display:block;margin-top:.5rem;font-weight:600}
+.detalle{margin:1.75rem 0 2.25rem;max-width:30rem}
+.detalle ul{margin-block:.9rem}
+.detalle li{display:grid;grid-template-columns:1rem 1fr;gap:.85rem;padding-block:.35rem}
+.detalle li .estrella{margin-top:.3em;fill:#f3cfae}
+.plan .boton{margin-top:auto}
+.reserva{margin-top:clamp(3rem,6vw,5rem);max-width:46rem;font-size:clamp(1.25rem,2.2vw,1.625rem);line-height:1.4;text-wrap:balance}
+
+.cierre{position:relative;isolation:isolate;overflow:clip;padding:var(--aire) var(--margen) calc(var(--aire) + 1rem);display:grid;justify-items:center;text-align:center}
+.cierre blockquote{margin:0;max-width:58rem;font:italic 400 clamp(1.625rem,3.5vw,2.875rem)/1.28 var(--display);font-variation-settings:"opsz" 24;text-wrap:balance}
+.cierre cite{display:block;margin-top:1.5rem;font:600 1.0625rem/1.4 var(--texto);color:var(--oro)}
+.divisor{display:flex;align-items:center;gap:1rem;width:min(100%,34rem);margin-block:clamp(3.5rem,7vw,6rem)}
+.divisor::before,.divisor::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#0000,var(--oro))}
+.divisor::after{transform:scaleX(-1)}
+.cierre h2{max-width:19ch}
+.cierre>p{max-width:34rem;margin:1.5rem 0 2.25rem;color:var(--rosa);font-size:1.125rem;text-wrap:balance}
+.botones{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+.arcos{position:absolute;z-index:-1;inset:0;width:100%;height:100%;fill:none;stroke:var(--oro);opacity:.5;pointer-events:none}
+footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--rosa);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;font-size:1rem}
+
+@media (max-width:900px){
+  .barra{gap:.75rem}
+  .barra .boton{padding-inline:1.5rem}
+  .barra nav{display:none}
+  .portada{display:block;min-height:0;padding-top:0}
+  .foto{position:relative;display:block;width:100vw;max-width:none;height:auto;aspect-ratio:900/780;margin-inline:calc(var(--margen)*-1);-webkit-mask:linear-gradient(#000 60%,#0000 100%);mask:linear-gradient(#000 60%,#0000 100%)}
+  .titulo{font-size:min(17.6vw,8rem);margin-top:-1.05em;width:100%}
+  .titulo .cinta{font-size:.3em}
+  .accion .boton{width:100%}
+  .incluye,.planes{grid-template-columns:minmax(0,1fr)}
+  .plan:first-child{padding:0 0 3.5rem}
+  .plan+.plan{padding:3.5rem 0 0;border-left:0;border-top:1px solid #fbeee059}
+  .plan .boton,.botones .boton{width:100%}
+  .botones{width:100%}
+  .ceja path{stroke:var(--oro);stroke-width:.8}
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .cinta{animation:cinta 1.1s .15s var(--salida) backwards}
+  @keyframes cinta{from{clip-path:polygon(1.1em 0,1.2em 0,.1em 100%,0 100%)}}
+  @supports (animation-timeline:view()){
+    .trazos{view-timeline:--trazos}
+    .ceja path{animation:trazo linear both;animation-timeline:--trazos;animation-range:cover calc(22% + var(--i)*.55%) cover calc(28% + var(--i)*.55%)}
+    @keyframes trazo{from{scale:0}}
+  }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="estrella" viewBox="0 0 16 16"><path d="M8 0c.7 4.900 3.100 7.300 8 8-4.900.7-7.300 3.100-8 8-.7-4.900-3.100-7.300-8-8 4.900-.7 7.300-3.100 8-8z"/></symbol></svg>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="barra">
+  <a class="marca" href="#contenido">Celestial Strokes</a>
+  <nav aria-label="Secciones"><a href="#incluye">Qué incluye</a><a href="#modalidades">Modalidades y precios</a></nav>
+  <a class="boton" href="#modalidades">Reservar</a>
+</header>
+
+<main id="contenido">
+  <section class="portada">
+    <img class="foto" src="assets/silvia-morales.webp" width="900" height="780" fetchpriority="high" alt="Silvia Morales con blazer blanco; detrás, una ceja trabajada con la técnica Hair Strokes, pigmentos y una máquina.">
+    <div class="texto">
+      <h1 class="titulo" aria-label="Celestial Strokes"><span aria-hidden="true">CELESTIAL</span><span class="cinta" aria-hidden="true"><i>S</i><i>T</i><i>R</i><i>O</i><i>K</i><i>E</i><i>S</i></span></h1>
+      <p class="por">Online Masterclass 2027, <span>by Silvia Morales</span></p>
+      <p class="promesa">Domina la técnica Hair Strokes de la mano de una campeona mundial, desde cualquier lugar del mundo.</p>
+      <div class="accion">
+        <a class="boton" href="#modalidades">Reservar con $200 USD</a>
+        <p><strong>Primer lanzamiento: febrero 2027</strong><br>Cupos limitados, acceso internacional</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="trazos" aria-labelledby="t-meses">
+    <h2 id="t-meses">4 meses de formación, mentoría y acompañamiento personalizado</h2>
+    <p>Trazo a trazo: las lecciones se desbloquean según tu evolución.</p>
+    <svg class="ceja" viewBox="40 50 940 225" aria-hidden="true"><path style="--i:-0;transform-origin:60px 262px" d="M60.1 261.6Q79.2 192.2 95.2 152.7Q75.9 191.2 60.1 261.6z"/><path style="--i:1;transform-origin:70px 259px" d="M70.2 259.3Q89.9 190.4 105.8 151.2Q86.7 189.3 70.2 259.3z"/><path style="--i:2;transform-origin:81px 256px" d="M81.1 255.6Q101.0 188.5 118.0 152.1Q97.8 187.4 81.1 255.6z"/><path style="--i:2;transform-origin:89px 254px" d="M88.5 253.8Q108.8 187.2 129.4 153.3Q105.6 185.9 88.5 253.8z"/><path style="--i:2;transform-origin:96px 212px" d="M96.2 212.0Q111.2 179.3 130.4 152.1Q109.0 178.0 96.2 212.0z"/><path style="--i:3;transform-origin:104px 211px" d="M104.0 211.3Q119.9 177.5 141.5 146.2Q117.6 176.2 104.0 211.3z"/><path style="--i:3;transform-origin:103px 250px" d="M103.2 249.6Q124.0 184.6 148.7 144.6Q120.9 183.2 103.2 249.6z"/><path style="--i:4;transform-origin:108px 255px" d="M108.2 254.5Q130.4 183.4 154.7 149.9Q127.3 182.0 108.2 254.5z"/><path style="--i:4;transform-origin:119px 218px" d="M119.4 218.5Q138.4 173.6 162.5 143.7Q136.2 172.3 119.4 218.5z"/><path style="--i:4;transform-origin:119px 251px" d="M118.8 250.7Q141.3 181.4 165.2 144.6Q138.2 180.1 118.8 250.7z"/><path style="--i:5;transform-origin:131px 244px" d="M130.9 244.0Q153.4 179.3 183.4 140.0Q150.4 177.8 130.9 244.0z"/><path style="--i:5;transform-origin:138px 208px" d="M137.5 208.1Q156.9 169.9 184.3 144.5Q154.8 168.3 137.5 208.1z"/><path style="--i:6;transform-origin:141px 243px" d="M141.2 242.8Q164.6 177.3 196.0 142.5Q161.6 175.7 141.2 242.8z"/><path style="--i:6;transform-origin:159px 131px" d="M158.7 130.8Q173.4 140.7 191.8 172.9Q175.9 138.7 158.7 130.8z"/><path style="--i:6;transform-origin:151px 199px" d="M151.0 199.0Q170.5 167.1 202.7 134.2Q168.5 165.4 151.0 199.0z"/><path style="--i:7;transform-origin:154px 238px" d="M154.3 237.6Q178.2 175.0 216.6 134.9Q175.3 173.2 154.3 237.6z"/><path style="--i:7;transform-origin:169px 133px" d="M169.0 133.0Q186.1 138.4 209.4 167.9Q188.2 136.0 169.0 133.0z"/><path style="--i:7;transform-origin:162px 212px" d="M162.5 212.1Q185.5 163.9 214.2 137.8Q183.4 162.4 162.5 212.1z"/><path style="--i:7;transform-origin:161px 241px" d="M160.5 241.1Q185.5 173.6 219.5 142.0Q182.6 171.9 160.5 241.1z"/><path style="--i:7;transform-origin:177px 127px" d="M177.2 126.5Q194.6 136.6 213.5 167.6Q197.0 134.5 177.2 126.5z"/><path style="--i:8;transform-origin:173px 237px" d="M173.3 237.0Q199.0 171.3 242.2 135.4Q196.2 169.4 173.3 237.0z"/><path style="--i:8;transform-origin:188px 125px" d="M187.9 124.5Q207.1 134.5 235.2 157.5Q208.9 131.9 187.9 124.5z"/><path style="--i:9;transform-origin:183px 207px" d="M183.1 206.6Q207.6 159.4 242.4 137.5Q205.6 157.7 183.1 206.6z"/><path style="--i:9;transform-origin:185px 231px" d="M185.1 231.4Q211.2 169.1 247.2 137.6Q208.3 167.2 185.1 231.4z"/><path style="--i:9;transform-origin:200px 123px" d="M199.6 123.4Q220.7 131.9 251.9 160.8Q222.6 129.3 199.6 123.4z"/><path style="--i:9;transform-origin:196px 194px" d="M195.5 194.0Q219.8 157.0 257.5 129.5Q217.9 155.2 195.5 194.0z"/><path style="--i:10;transform-origin:206px 122px" d="M206.1 121.8Q228.2 130.5 254.0 153.8Q229.9 127.9 206.1 121.8z"/><path style="--i:10;transform-origin:195px 231px" d="M194.9 231.5Q222.0 167.3 272.7 131.7Q219.3 165.2 194.9 231.5z"/><path style="--i:10;transform-origin:201px 229px" d="M201.3 229.0Q228.7 166.1 278.3 132.7Q226.0 164.0 201.3 229.0z"/><path style="--i:11;transform-origin:218px 119px" d="M218.2 119.2Q242.0 128.1 276.4 151.5Q243.6 125.3 218.2 119.2z"/><path style="--i:11;transform-origin:213px 193px" d="M213.2 193.3Q239.6 153.1 276.4 130.4Q237.7 151.3 213.2 193.3z"/><path style="--i:11;transform-origin:212px 228px" d="M211.6 228.4Q240.0 164.2 295.5 125.6Q237.4 162.0 211.6 228.4z"/><path style="--i:11;transform-origin:227px 118px" d="M226.5 118.3Q251.8 126.4 288.2 145.9Q253.1 123.5 226.5 118.3z"/><path style="--i:12;transform-origin:222px 227px" d="M222.2 226.5Q251.5 162.2 296.8 134.0Q248.9 160.1 222.2 226.5z"/><path style="--i:12;transform-origin:236px 113px" d="M236.4 113.2Q262.7 124.5 302.6 147.5Q264.2 121.6 236.4 113.2z"/><path style="--i:12;transform-origin:233px 183px" d="M232.9 182.7Q260.2 149.2 298.6 130.2Q258.6 147.2 232.9 182.7z"/><path style="--i:13;transform-origin:236px 224px" d="M236.2 223.7Q266.6 159.8 322.6 127.0Q264.1 157.5 236.2 223.7z"/><path style="--i:13;transform-origin:248px 115px" d="M247.9 115.0Q276.4 122.2 312.8 146.2Q277.8 119.3 247.9 115.0z"/><path style="--i:13;transform-origin:244px 218px" d="M244.0 218.4Q274.7 158.5 325.8 125.3Q272.2 156.2 244.0 218.4z"/><path style="--i:13;transform-origin:249px 183px" d="M248.9 182.8Q278.2 145.9 329.9 125.2Q276.7 143.8 248.9 182.8z"/><path style="--i:14;transform-origin:258px 114px" d="M258.2 114.0Q288.4 120.3 333.1 142.9Q289.6 117.3 258.2 114.0z"/><path style="--i:14;transform-origin:254px 218px" d="M254.1 218.1Q285.8 156.8 340.3 127.9Q283.3 154.4 254.1 218.1z"/><path style="--i:14;transform-origin:268px 107px" d="M267.9 107.2Q298.9 118.6 339.5 142.4Q300.3 115.7 267.9 107.2z"/><path style="--i:14;transform-origin:261px 186px" d="M261.1 186.4Q292.3 143.4 347.6 121.8Q290.7 141.3 261.1 186.4z"/><path style="--i:15;transform-origin:269px 212px" d="M269.4 212.2Q302.1 154.3 362.2 120.0Q299.7 151.9 269.4 212.2z"/><path style="--i:15;transform-origin:279px 110px" d="M279.2 109.7Q312.4 116.6 354.8 141.1Q313.6 113.6 279.2 109.7z"/><path style="--i:15;transform-origin:276px 213px" d="M275.9 213.4Q309.3 153.3 381.4 120.5Q307.1 150.7 275.9 213.4z"/><path style="--i:15;transform-origin:280px 170px" d="M280.3 170.0Q312.0 140.1 363.5 119.1Q310.7 137.9 280.3 170.0z"/><path style="--i:16;transform-origin:291px 102px" d="M291.4 102.0Q325.7 114.6 366.0 139.1Q327.1 111.7 291.4 102.0z"/><path style="--i:16;transform-origin:286px 207px" d="M286.3 207.3Q320.3 151.7 382.5 125.4Q318.1 149.1 286.3 207.3z"/><path style="--i:16;transform-origin:297px 104px" d="M297.3 104.1Q333.1 113.7 383.8 132.4Q334.0 110.7 297.3 104.1z"/><path style="--i:17;transform-origin:297px 168px" d="M297.1 167.7Q330.6 137.1 387.3 119.1Q329.4 134.8 297.1 167.7z"/><path style="--i:17;transform-origin:300px 208px" d="M300.2 208.4Q335.8 149.6 403.1 126.1Q333.7 147.0 300.2 208.4z"/><path style="--i:17;transform-origin:309px 103px" d="M309.5 102.7Q346.9 111.8 389.0 135.0Q348.1 108.9 309.5 102.7z"/><path style="--i:17;transform-origin:308px 166px" d="M307.7 166.4Q342.4 135.3 394.6 121.9Q341.2 133.0 307.7 166.4z"/><path style="--i:18;transform-origin:308px 205px" d="M307.5 205.3Q343.7 148.6 411.9 120.7Q341.5 145.9 307.5 205.3z"/><path style="--i:18;transform-origin:322px 102px" d="M322.1 101.7Q361.6 110.1 416.6 137.6Q362.7 107.1 322.1 101.7z"/><path style="--i:18;transform-origin:320px 204px" d="M319.7 203.5Q356.3 146.8 441.6 119.4Q354.4 144.0 319.7 203.5z"/><path style="--i:19;transform-origin:329px 100px" d="M329.0 100.0Q369.4 109.2 424.2 134.1Q370.5 106.2 329.0 100.0z"/><path style="--i:19;transform-origin:328px 169px" d="M327.6 169.0Q363.6 132.1 429.5 116.5Q362.4 129.8 327.6 169.0z"/><path style="--i:19;transform-origin:332px 199px" d="M331.8 198.5Q368.1 144.8 436.6 123.0Q366.1 142.1 331.8 198.5z"/><path style="--i:19;transform-origin:341px 96px" d="M340.6 95.8Q382.5 107.8 428.1 130.1Q383.6 104.8 340.6 95.8z"/><path style="--i:20;transform-origin:350px 95px" d="M349.9 95.1Q393.2 106.7 443.2 133.9Q394.5 103.8 349.9 95.1z"/><path style="--i:20;transform-origin:345px 172px" d="M345.4 172.3Q382.0 129.3 439.0 112.1Q380.6 127.2 345.4 172.3z"/><path style="--i:20;transform-origin:344px 196px" d="M344.4 196.3Q380.6 142.9 450.8 121.3Q378.7 140.1 344.4 196.3z"/><path style="--i:21;transform-origin:354px 194px" d="M354.4 193.6Q390.6 141.4 460.0 113.4Q388.6 138.7 354.4 193.6z"/><path style="--i:21;transform-origin:356px 167px" d="M356.1 166.7Q392.3 128.0 459.6 110.2Q391.1 125.7 356.1 166.7z"/><path style="--i:21;transform-origin:363px 94px" d="M362.6 93.8Q407.9 105.5 462.8 130.5Q409.0 102.5 362.6 93.8z"/><path style="--i:22;transform-origin:366px 193px" d="M366.0 193.5Q402.1 139.9 476.4 120.2Q400.3 137.0 366.0 193.5z"/><path style="--i:22;transform-origin:373px 94px" d="M373.2 94.1Q418.9 104.4 470.5 127.8Q420.0 101.4 373.2 94.1z"/><path style="--i:22;transform-origin:373px 190px" d="M372.5 190.1Q408.6 139.0 479.1 114.5Q406.6 136.2 372.5 190.1z"/><path style="--i:22;transform-origin:374px 166px" d="M374.3 166.2Q410.7 125.6 471.0 109.1Q409.4 123.4 374.3 166.2z"/><path style="--i:23;transform-origin:385px 91px" d="M384.7 90.5Q430.5 103.3 496.2 126.3Q431.5 100.3 384.7 90.5z"/><path style="--i:23;transform-origin:385px 189px" d="M384.6 188.7Q420.6 137.5 499.1 117.2Q418.8 134.6 384.6 188.7z"/><path style="--i:23;transform-origin:392px 164px" d="M391.6 163.7Q428.0 123.7 495.6 109.4Q426.8 121.4 391.6 163.7z"/><path style="--i:23;transform-origin:396px 91px" d="M396.5 91.0Q442.7 102.4 506.3 124.0Q443.6 99.3 396.5 91.0z"/><path style="--i:24;transform-origin:395px 188px" d="M395.1 187.5Q431.1 136.2 498.1 117.9Q429.2 133.4 395.1 187.5z"/><path style="--i:24;transform-origin:408px 89px" d="M407.6 89.4Q453.9 101.6 508.6 122.9Q454.9 98.5 407.6 89.4z"/><path style="--i:24;transform-origin:408px 185px" d="M408.2 184.5Q444.0 134.9 523.5 116.6Q442.3 131.9 408.2 184.5z"/><path style="--i:25;transform-origin:415px 85px" d="M415.1 84.7Q461.2 101.1 528.4 129.2Q462.4 98.1 415.1 84.7z"/><path style="--i:25;transform-origin:414px 148px" d="M413.9 147.5Q449.5 121.7 521.6 110.0Q448.7 119.2 413.9 147.5z"/><path style="--i:25;transform-origin:421px 186px" d="M421.0 186.3Q457.1 133.6 523.3 116.7Q455.1 130.7 421.0 186.3z"/><path style="--i:25;transform-origin:426px 85px" d="M426.0 85.4Q472.4 100.5 526.2 129.6Q473.7 97.5 426.0 85.4z"/><path style="--i:26;transform-origin:429px 155px" d="M429.2 155.4Q465.4 120.3 525.8 110.3Q464.3 118.0 429.2 155.4z"/><path style="--i:26;transform-origin:429px 186px" d="M429.5 185.8Q465.5 132.8 535.5 115.7Q463.7 130.0 429.5 185.8z"/><path style="--i:26;transform-origin:440px 86px" d="M440.0 86.1Q486.7 99.9 552.4 128.9Q487.9 96.9 440.0 86.1z"/><path style="--i:27;transform-origin:441px 184px" d="M441.3 183.6Q477.3 131.9 551.7 111.4Q475.4 129.0 441.3 183.6z"/><path style="--i:27;transform-origin:449px 84px" d="M448.7 84.1Q495.5 99.6 544.5 128.3Q496.8 96.7 448.7 84.1z"/><path style="--i:27;transform-origin:448px 144px" d="M447.6 144.1Q483.4 119.2 542.7 110.6Q482.5 116.8 447.6 144.1z"/><path style="--i:28;transform-origin:455px 179px" d="M454.7 178.7Q490.5 131.0 572.5 114.5Q488.8 128.0 454.7 178.7z"/><path style="--i:28;transform-origin:461px 82px" d="M461.3 82.2Q508.3 99.5 578.3 129.2Q509.5 96.5 461.3 82.2z"/><path style="--i:28;transform-origin:459px 151px" d="M459.1 150.9Q495.3 118.6 557.7 110.7Q494.3 116.2 459.1 150.9z"/><path style="--i:28;transform-origin:461px 181px" d="M461.2 181.3Q497.2 130.5 564.1 111.5Q495.3 127.7 461.2 181.3z"/><path style="--i:28;transform-origin:471px 83px" d="M471.3 82.7Q518.6 99.4 578.6 124.6Q519.7 96.4 471.3 82.7z"/><path style="--i:29;transform-origin:475px 146px" d="M474.7 146.3Q510.7 118.0 581.5 110.4Q509.9 115.5 474.7 146.3z"/><path style="--i:29;transform-origin:476px 174px" d="M475.6 174.3Q511.3 129.9 578.5 114.4Q509.6 126.9 475.6 174.3z"/><path style="--i:29;transform-origin:481px 86px" d="M480.6 86.2Q528.1 99.5 579.5 129.9Q529.3 96.5 480.6 86.2z"/><path style="--i:30;transform-origin:486px 174px" d="M485.5 174.4Q521.2 129.5 595.4 112.4Q519.6 126.5 485.5 174.4z"/><path style="--i:30;transform-origin:494px 84px" d="M493.7 83.6Q541.3 99.7 603.2 129.9Q542.6 96.8 493.7 83.6z"/><path style="--i:30;transform-origin:495px 174px" d="M494.5 174.4Q530.1 129.3 614.0 114.7Q528.6 126.2 494.5 174.4z"/><path style="--i:30;transform-origin:498px 144px" d="M497.5 144.5Q533.7 117.6 592.3 109.4Q532.8 115.1 497.5 144.5z"/><path style="--i:31;transform-origin:503px 85px" d="M502.9 85.2Q550.8 100.1 618.9 124.4Q551.8 97.0 502.9 85.2z"/><path style="--i:31;transform-origin:509px 172px" d="M509.4 172.1Q544.9 129.0 630.4 116.3Q543.5 125.9 509.4 172.1z"/><path style="--i:31;transform-origin:515px 147px" d="M515.0 147.3Q551.3 117.6 606.9 112.4Q550.4 115.2 515.0 147.3z"/><path style="--i:32;transform-origin:518px 86px" d="M518.1 85.9Q566.1 100.7 617.2 124.6Q567.3 97.8 518.1 85.9z"/><path style="--i:32;transform-origin:519px 171px" d="M518.5 171.3Q554.1 129.0 642.1 118.0Q552.7 125.9 518.5 171.3z"/><path style="--i:32;transform-origin:527px 83px" d="M526.9 82.5Q574.9 101.2 632.0 129.5Q576.2 98.3 526.9 82.5z"/><path style="--i:32;transform-origin:529px 143px" d="M529.2 142.5Q565.3 117.9 640.5 115.0Q564.7 115.4 529.2 142.5z"/><path style="--i:33;transform-origin:530px 170px" d="M530.2 169.8Q565.7 129.1 653.1 121.6Q564.4 125.9 530.2 169.8z"/><path style="--i:33;transform-origin:538px 85px" d="M538.4 84.7Q586.6 102.1 649.9 134.5Q587.9 99.2 538.4 84.7z"/><path style="--i:33;transform-origin:543px 171px" d="M542.6 171.0Q578.2 129.3 659.3 122.2Q576.8 126.1 542.6 171.0z"/><path style="--i:34;transform-origin:549px 149px" d="M548.6 148.7Q585.1 118.6 651.9 115.6Q584.3 116.2 548.6 148.7z"/><path style="--i:34;transform-origin:551px 83px" d="M550.7 83.1Q599.0 103.2 653.3 131.7Q600.4 100.3 550.7 83.1z"/><path style="--i:34;transform-origin:551px 169px" d="M550.9 169.1Q586.4 129.5 677.2 123.2Q585.3 126.3 550.9 169.1z"/><path style="--i:34;transform-origin:559px 148px" d="M559.4 148.1Q595.8 119.2 666.7 117.2Q595.1 116.7 559.4 148.1z"/><path style="--i:35;transform-origin:562px 86px" d="M562.2 86.1Q610.7 104.4 665.4 135.2Q612.1 101.5 562.2 86.1z"/><path style="--i:35;transform-origin:566px 170px" d="M565.8 169.5Q601.3 130.2 686.4 126.8Q600.2 127.0 565.8 169.5z"/><path style="--i:35;transform-origin:572px 89px" d="M572.3 88.8Q621.1 105.6 691.5 134.8Q622.2 102.6 572.3 88.8z"/><path style="--i:36;transform-origin:576px 167px" d="M575.7 166.9Q611.2 130.7 681.4 124.8Q610.0 127.5 575.7 166.9z"/><path style="--i:36;transform-origin:577px 141px" d="M576.9 140.6Q613.2 120.5 672.2 119.2Q612.6 118.0 576.9 140.6z"/><path style="--i:36;transform-origin:585px 86px" d="M584.8 85.7Q633.6 107.2 698.3 138.5Q634.9 104.3 584.8 85.7z"/><path style="--i:36;transform-origin:585px 168px" d="M584.8 167.7Q620.2 131.3 699.7 131.6Q619.2 128.1 584.8 167.7z"/><path style="--i:37;transform-origin:596px 89px" d="M595.6 88.6Q644.6 108.8 717.4 139.6Q645.9 105.9 595.6 88.6z"/><path style="--i:37;transform-origin:599px 146px" d="M599.4 145.9Q635.9 122.7 696.7 123.7Q635.3 120.2 599.4 145.9z"/><path style="--i:37;transform-origin:600px 168px" d="M599.9 167.8Q635.4 132.6 718.3 131.2Q634.4 129.3 599.9 167.8z"/><path style="--i:37;transform-origin:605px 88px" d="M605.2 87.8Q654.3 110.4 721.9 140.7Q655.6 107.5 605.2 87.8z"/><path style="--i:38;transform-origin:609px 170px" d="M608.8 170.0Q644.4 133.4 720.1 133.1Q643.3 130.2 608.8 170.0z"/><path style="--i:38;transform-origin:616px 140px" d="M615.8 140.0Q652.1 124.7 716.8 130.8Q651.8 122.1 615.8 140.0z"/><path style="--i:38;transform-origin:620px 92px" d="M619.8 92.1Q669.0 113.0 740.2 144.2Q670.3 110.1 619.8 92.1z"/><path style="--i:38;transform-origin:620px 169px" d="M620.0 169.2Q655.4 134.7 745.5 139.5Q654.7 131.4 620.0 169.2z"/><path style="--i:39;transform-origin:631px 92px" d="M630.6 92.1Q679.9 115.1 748.3 148.7Q681.3 112.2 630.6 92.1z"/><path style="--i:39;transform-origin:633px 166px" d="M632.8 166.0Q668.3 136.2 745.0 139.3Q667.5 132.9 632.8 166.0z"/><path style="--i:39;transform-origin:637px 142px" d="M637.5 142.4Q673.8 127.9 740.9 135.6Q673.7 125.3 637.5 142.4z"/><path style="--i:40;transform-origin:642px 97px" d="M642.3 97.1Q691.7 117.6 750.6 149.0Q693.1 114.7 642.3 97.1z"/><path style="--i:40;transform-origin:643px 168px" d="M642.9 168.2Q678.4 137.7 766.5 144.1Q677.7 134.3 642.9 168.2z"/><path style="--i:40;transform-origin:650px 97px" d="M649.9 97.3Q699.4 119.3 765.2 151.9Q700.8 116.4 649.9 97.3z"/><path style="--i:40;transform-origin:653px 143px" d="M652.8 143.2Q689.1 130.5 765.2 143.2Q689.1 127.9 652.8 143.2z"/><path style="--i:41;transform-origin:658px 169px" d="M658.3 168.9Q693.7 140.0 776.8 150.2Q693.2 136.7 658.3 168.9z"/><path style="--i:41;transform-origin:663px 97px" d="M662.8 97.3Q712.3 122.4 778.8 157.1Q713.8 119.6 662.8 97.3z"/><path style="--i:41;transform-origin:666px 169px" d="M665.6 168.8Q701.1 141.3 790.3 152.0Q700.6 137.9 665.6 168.8z"/><path style="--i:42;transform-origin:671px 145px" d="M671.4 145.5Q707.8 134.1 782.9 146.9Q707.8 131.5 671.4 145.5z"/><path style="--i:42;transform-origin:677px 102px" d="M676.8 101.8Q726.5 126.1 790.1 160.1Q728.0 123.2 676.8 101.8z"/><path style="--i:42;transform-origin:680px 168px" d="M680.5 167.8Q715.9 144.0 792.1 155.8Q715.5 140.6 680.5 167.8z"/><path style="--i:43;transform-origin:689px 145px" d="M689.2 145.3Q725.6 137.9 803.1 154.7Q725.8 135.3 689.2 145.3z"/><path style="--i:43;transform-origin:690px 105px" d="M690.3 104.7Q740.2 129.9 807.8 164.1Q741.6 127.1 690.3 104.7z"/><path style="--i:43;transform-origin:691px 171px" d="M690.5 171.2Q726.1 146.0 801.0 157.6Q725.6 142.7 690.5 171.2z"/><path style="--i:44;transform-origin:702px 110px" d="M701.8 110.0Q751.9 133.4 817.6 167.5Q753.3 130.6 701.8 110.0z"/><path style="--i:44;transform-origin:703px 171px" d="M703.1 171.4Q738.6 148.8 816.2 161.3Q738.3 145.4 703.1 171.4z"/><path style="--i:44;transform-origin:704px 149px" d="M704.0 149.3Q740.4 141.5 814.9 160.0Q740.7 138.9 704.0 149.3z"/><path style="--i:44;transform-origin:709px 111px" d="M709.5 110.6Q759.5 135.8 812.3 168.0Q761.1 133.0 709.5 110.6z"/><path style="--i:45;transform-origin:717px 173px" d="M716.7 172.9Q752.2 152.0 824.2 167.6Q752.1 148.6 716.7 172.9z"/><path style="--i:45;transform-origin:721px 157px" d="M720.7 157.4Q757.4 146.0 830.7 164.1Q757.5 143.4 720.7 157.4z"/><path style="--i:45;transform-origin:722px 115px" d="M721.9 115.1Q772.0 140.0 829.6 171.2Q773.5 137.1 721.9 115.1z"/><path style="--i:45;transform-origin:728px 176px" d="M727.7 175.5Q763.2 154.7 850.4 176.1Q763.2 151.3 727.7 175.5z"/><path style="--i:46;transform-origin:735px 118px" d="M734.6 117.5Q784.9 144.5 859.0 183.9Q786.4 141.7 734.6 117.5z"/><path style="--i:46;transform-origin:736px 174px" d="M736.2 174.0Q771.7 157.0 842.7 174.3Q771.7 153.6 736.2 174.0z"/><path style="--i:46;transform-origin:738px 160px" d="M738.1 160.2Q774.8 151.0 837.0 168.8Q775.1 148.4 738.1 160.2z"/><path style="--i:47;transform-origin:749px 122px" d="M748.9 121.7Q799.2 149.8 869.8 189.9Q800.8 147.0 748.9 121.7z"/><path style="--i:47;transform-origin:749px 178px" d="M748.7 178.2Q784.1 160.5 874.5 187.8Q784.4 157.1 748.7 178.2z"/><path style="--i:47;transform-origin:755px 157px" d="M755.3 156.6Q791.9 156.4 851.2 175.3Q792.4 153.9 755.3 156.6z"/><path style="--i:47;transform-origin:758px 125px" d="M758.5 124.6Q808.8 153.6 862.0 184.0Q810.4 150.8 758.5 124.6z"/><path style="--i:47;transform-origin:759px 180px" d="M758.5 179.6Q794.1 163.5 879.8 189.7Q794.4 160.1 758.5 179.6z"/><path style="--i:48;transform-origin:768px 129px" d="M767.8 128.8Q818.2 157.4 874.2 190.6Q819.8 154.7 767.8 128.8z"/><path style="--i:48;transform-origin:771px 163px" d="M771.4 163.1Q808.1 162.0 882.8 190.3Q808.7 159.4 771.4 163.1z"/><path style="--i:48;transform-origin:773px 180px" d="M773.1 180.1Q808.5 168.1 898.9 197.9Q809.0 164.7 773.1 180.1z"/><path style="--i:49;transform-origin:782px 135px" d="M782.2 135.4Q832.8 163.6 906.8 205.7Q834.3 160.9 782.2 135.4z"/><path style="--i:49;transform-origin:785px 184px" d="M785.1 183.6Q820.6 172.1 903.1 201.7Q821.1 168.8 785.1 183.6z"/><path style="--i:49;transform-origin:789px 169px" d="M788.8 168.9Q825.6 168.4 896.6 195.5Q826.3 165.9 788.8 168.9z"/><path style="--i:49;transform-origin:794px 138px" d="M793.6 138.4Q844.2 168.8 904.8 205.1Q845.8 166.0 793.6 138.4z"/><path style="--i:49;transform-origin:793px 184px" d="M793.0 184.4Q828.4 174.9 916.7 208.9Q829.1 171.5 793.0 184.4z"/><path style="--i:50;transform-origin:806px 144px" d="M806.2 143.8Q856.9 174.8 915.8 209.7Q858.5 172.0 806.2 143.8z"/><path style="--i:50;transform-origin:807px 176px" d="M806.5 176.1Q843.5 175.5 905.9 201.9Q844.1 173.0 806.5 176.1z"/><path style="--i:50;transform-origin:806px 187px" d="M806.2 187.4Q841.7 179.8 929.8 215.5Q842.5 176.5 806.2 187.4z"/><path style="--i:51;transform-origin:816px 149px" d="M816.0 149.4Q866.8 179.6 924.7 215.4Q868.4 176.9 816.0 149.4z"/><path style="--i:51;transform-origin:820px 190px" d="M819.9 189.5Q855.4 185.1 936.6 219.0Q856.3 181.8 819.9 189.5z"/><path style="--i:51;transform-origin:827px 153px" d="M827.2 152.7Q878.0 185.3 939.5 222.1Q879.6 182.6 827.2 152.7z"/><path style="--i:52;transform-origin:827px 178px" d="M826.5 178.0Q863.4 184.0 934.8 217.9Q864.3 181.5 826.5 178.0z"/><path style="--i:52;transform-origin:833px 194px" d="M833.3 194.3Q868.9 190.7 963.1 235.1Q869.9 187.4 833.3 194.3z"/><path style="--i:52;transform-origin:841px 195px" d="M840.7 195.4Q876.2 193.8 963.2 235.1Q877.3 190.6 840.7 195.4z"/><path style="--i:52;transform-origin:842px 162px" d="M842.5 161.5Q893.4 193.5 963.1 235.7Q895.1 190.8 842.5 161.5z"/><path style="--i:53;transform-origin:844px 186px" d="M844.0 186.3Q881.0 192.1 943.7 222.6Q881.9 189.6 844.0 186.3z"/><path style="--i:53;transform-origin:851px 164px" d="M850.6 163.8Q900.3 197.4 961.4 235.0Q902.1 194.7 850.6 163.8z"/><path style="--i:53;transform-origin:854px 199px" d="M853.9 198.8Q886.5 198.4 963.4 235.3Q887.5 195.1 853.9 198.8z"/><path style="--i:54;transform-origin:868px 174px" d="M867.7 174.0Q909.8 202.8 963.1 235.7Q911.6 200.1 867.7 174.0z"/><path style="--i:54;transform-origin:869px 203px" d="M869.0 203.4Q897.1 203.2 963.2 235.5Q898.2 200.0 869.0 203.4z"/><path style="--i:55;transform-origin:878px 179px" d="M878.3 179.4Q915.6 206.1 963.1 235.8Q917.4 203.5 878.3 179.4z"/><path style="--i:55;transform-origin:880px 206px" d="M879.5 206.1Q904.5 206.8 963.3 235.3Q905.6 203.5 879.5 206.1z"/><path style="--i:55;transform-origin:890px 186px" d="M889.6 186.3Q921.9 209.8 963.0 235.9Q923.7 207.2 889.6 186.3z"/><path style="--i:55;transform-origin:888px 209px" d="M888.5 209.0Q910.7 209.8 963.4 235.2Q911.9 206.6 888.5 209.0z"/><path style="--i:56;transform-origin:899px 192px" d="M899.3 192.0Q927.2 213.1 963.0 236.1Q929.0 210.4 899.3 192.0z"/><path style="--i:56;transform-origin:902px 214px" d="M902.2 213.9Q920.4 214.6 961.2 233.9Q921.5 211.4 902.2 213.9z"/><path style="--i:57;transform-origin:913px 199px" d="M912.8 199.4Q934.6 217.6 962.5 235.8Q936.5 215.0 912.8 199.4z"/><path style="--i:57;transform-origin:916px 219px" d="M915.8 219.3Q930.1 219.6 959.4 233.0Q931.1 216.4 915.8 219.3z"/><path style="--i:58;transform-origin:926px 208px" d="M925.7 207.9Q941.6 222.1 963.0 235.9Q943.6 219.5 925.7 207.9z"/></svg>
+    <ul class="meses"><li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg>Mes 1</li><li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg>Mes 2</li><li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg>Mes 3</li><li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg>Mes 4</li></ul>
+  </section>
+
+  <section class="incluye" id="incluye" aria-labelledby="t-incluye">
+    <div>
+      <h2 id="t-incluye">¿Qué incluye?</h2>
+      <figure><img src="assets/hair-strokes.webp" width="540" height="192" loading="lazy" alt="Detalle de una ceja con trazos finos pelo a pelo mientras se peina con un cepillo."></figure>
+    </div>
+    <ul>
+      <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Acceso durante 4 meses a nuestra plataforma de clases pregrabadas.</span></li>
+      <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Una clase semanal <strong>en vivo</strong> con la máster para prácticas y resolución de dudas.</span></li>
+      <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Retroalimentación personalizada de cada una de tus prácticas.</span></li>
+      <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Material didáctico digital para entrenamiento.</span></li>
+      <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Aprendizaje progresivo con desbloqueo de lecciones según tu evolución.</span></li>
+      <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Certificación digital.</span></li>
+    </ul>
+  </section>
+
+  <section class="modalidades" id="modalidades" aria-labelledby="t-modalidades">
+    <h2 id="t-modalidades">Elige tu modalidad de formación</h2>
+    <div class="planes">
+      <article class="plan">
+        <h3>Modalidad 100% online</h3>
+        <p class="precio"><s aria-label="Precio regular: $1.200 USD">Precio regular: $1.200 USD</s><strong>$850<small>USD</small></strong><span>Precio de lanzamiento</span></p>
+        <div class="detalle"><p>Toda la formación online de 4 meses, desde cualquier lugar del mundo.</p></div>
+        <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20100%25%20online.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Reservar modalidad online</a>
+      </article>
+      <article class="plan">
+        <h3>Modalidad híbrida</h3>
+        <p class="precio"><s aria-label="Precio regular: $1.300 USD">Precio regular: $1.300 USD</s><strong>$1.150<small>USD</small></strong><span>Precio de lanzamiento</span></p>
+        <div class="detalle">
+          <p>Incluye toda la formación online + una experiencia presencial en Costa Rica:</p>
+          <ul>
+            <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Perfeccionamiento de la técnica sobre látex.</span></li>
+            <li><svg class="estrella" aria-hidden="true"><use href="#estrella"/></svg><span>Procedimiento en modelo real bajo la supervisión directa de la máster.</span></li>
+          </ul>
+          <p>La fecha presencial será establecida previamente por la máster.</p>
+        </div>
+        <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20h%C3%ADbrida.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Reservar modalidad híbrida</a>
+      </article>
+    </div>
+    <p class="reserva"><strong>Reserva tu espacio con solo $200 USD</strong> en cualquiera de las dos modalidades.</p>
+  </section>
+
+  <section class="cierre" aria-labelledby="t-cierre">
+    <svg class="arcos" viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-60 180C190 330 250 700 40 1060"/><path d="M-80 420C60 540 190 640 330 700" opacity=".6"/><path d="M1500 120C1230 330 1180 640 1420 1040"/><path d="M1520 560C1400 720 1260 820 1090 880" opacity=".6"/></svg>
+    <blockquote>No estás adquiriendo únicamente un curso pregrabado, estás invirtiendo en una formación en la que te acompañaré personalmente durante tu evolución como artista.<cite>Silvia Morales</cite></blockquote>
+    <div class="divisor" aria-hidden="true"><svg class="estrella"><use href="#estrella"/></svg></div>
+    <h2 id="t-cierre">¿Estás lista para llevar tu técnica al siguiente nivel?</h2>
+    <p>Cuéntanos cuál modalidad deseas reservar y te compartiremos los pasos para formalizar tu inscripción.</p>
+    <div class="botones">
+      <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20100%25%20online.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Quiero la modalidad online</a>
+      <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20h%C3%ADbrida.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Quiero la modalidad híbrida</a>
+    </div>
+  </section>
+</main>
+
+<footer><span>Celestial Strokes, por Silvia Morales</span><span>Primer lanzamiento: febrero 2027</span></footer>
+</body>
+</html>

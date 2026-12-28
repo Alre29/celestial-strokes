@@ -1,0 +1,16 @@
+name = "celestial-strokes-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ORIGEN = "https://alre29.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "celestial-strokes"
+database_id = "e55ad473-ef29-4fa0-b600-e3a0dd8cfa5f"
+
+[[ratelimits]]
+name = "LIMITE"
+namespace_id = "2901"
+simple = { limit = 5, period = 60 }

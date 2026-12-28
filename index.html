@@ -45,7 +45,7 @@ section{scroll-margin-top:4.5rem}
 .saltar{position:absolute;left:-999px;z-index:9;background:var(--marfil);color:var(--noche);padding:.75rem 1rem}
 .saltar:focus{left:1rem;top:1rem}
 
-.boton{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.75rem 2.25rem;background:var(--marfil);color:#5a0b15;font-weight:700;line-height:1.2;text-align:center;text-decoration:none;clip-path:polygon(1rem 0,100% 0,calc(100% - 1rem) 100%,0 100%);transition:background-color .25s,color .25s}
+.boton{border:0;cursor:pointer;font-family:inherit;font-size:inherit;display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.75rem 2.25rem;background:var(--marfil);color:#5a0b15;font-weight:700;line-height:1.2;text-align:center;text-decoration:none;clip-path:polygon(1rem 0,100% 0,calc(100% - 1rem) 100%,0 100%);transition:background-color .25s,color .25s}
 .boton:hover{background:var(--oro);color:var(--noche)}
 .boton:active{background:var(--rosa)}
 /* the slanted shape clips an outer ring, so focus is drawn inside */
@@ -115,6 +115,42 @@ section{scroll-margin-top:4.5rem}
 .cierre h2{max-width:19ch}
 .cierre>p{max-width:34rem;margin:1.5rem 0 2.25rem;color:var(--rosa);font-size:1.125rem;text-wrap:balance}
 .botones{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+.panel{width:min(100%,40rem);max-width:none;max-height:min(100dvh,56rem);margin:auto;padding:0;border:0;background:var(--marfil);color:#3a0c13;color-scheme:light;overscroll-behavior:contain}
+.panel::backdrop{background:#1c0609d9}
+html:has(.panel[open]){overflow:hidden;scrollbar-gutter:stable}
+.panel :focus-visible{outline-color:var(--rojo);outline-offset:2px}
+.panel ::selection{background:var(--rojo);color:var(--marfil)}
+.panel>div{padding:clamp(1.5rem,5vw,2.75rem) clamp(1.25rem,5vw,3rem)}
+.panel h2{font-size:clamp(2rem,5vw,2.75rem);padding-right:3rem}
+.panel h2:focus{outline:0}
+.cerrar{position:absolute;top:1rem;right:1rem;width:3rem;height:3rem;display:grid;place-items:center;border:0;background:none;color:inherit;cursor:pointer}
+.cerrar:hover{color:var(--rojo-vivo)}
+.cerrar svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.intro{margin-top:.75rem;line-height:1.5}
+.panel fieldset{margin:0;padding:0;border:0;min-width:0}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1rem;margin-top:1.75rem}
+.campo label,.panel legend{display:block;padding:0;margin-bottom:.4rem;font-weight:700}
+.campo input{width:100%;min-height:3.25rem;padding:.6rem .85rem;border:1px solid #8a5a57;border-radius:0;background:#fffaf4;color:inherit;font:inherit}
+.campo small{display:block;margin-top:.35rem;font-size:.9375rem;color:#6e3a3a}
+.campo input:user-invalid,.campo input[aria-invalid=true]{border:2px solid var(--rojo-vivo)}
+.grupo{margin-top:1.75rem!important}
+.opciones{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.opciones label{display:flex;align-items:center;gap:.7rem;min-height:3.25rem;padding:.6rem .85rem;border:1px solid #8a5a57;background:#fffaf4;line-height:1.3;cursor:pointer}
+.opciones label:hover{border-color:var(--rojo)}
+.opciones label:has(:checked){border-color:var(--rojo);background:var(--rojo);color:var(--marfil)}
+.opciones label:has(:focus-visible){outline:2px solid var(--rojo);outline-offset:2px}
+.opciones input{flex:none;width:1.15rem;height:1.15rem;margin:0;accent-color:var(--rojo);outline:0}
+.opciones label:has(:checked) input{accent-color:var(--marfil)}
+.tecnicas .campo{margin-top:1rem}
+.trampa{position:absolute;left:-999rem}
+.aviso{margin-top:1.25rem;padding:.85rem 1rem;background:#f6d3cc;color:#74101c;font-weight:600;line-height:1.45}
+.enviar{width:100%;margin-top:1.75rem;background:var(--rojo);color:var(--marfil)}
+.enviar:hover{background:#74101c;color:var(--marfil)}
+.enviar:active{background:#5f0c16}
+.enviar:focus-visible{background:var(--rojo);outline-color:var(--marfil)}
+.enviar:disabled{opacity:.65;cursor:progress}
+.privado{margin-top:1rem;font-size:.9375rem;line-height:1.5;color:#6e3a3a}
+.listo .boton{margin-top:1.75rem}
 .arcos{position:absolute;z-index:-1;inset:0;width:100%;height:100%;fill:none;stroke:var(--oro);opacity:.5;pointer-events:none}
 footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--rosa);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;font-size:1rem}
 
@@ -132,9 +168,13 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
   .plan+.plan{padding:3.5rem 0 0;border-left:0;border-top:1px solid #fbeee059}
   .plan .boton,.botones .boton{width:100%}
   .botones{width:100%}
+  .panel{max-height:100dvh;height:100dvh}
   .ceja path{stroke:var(--oro);stroke-width:.8}
 }
+@media (max-width:480px){.campos,.opciones{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:no-preference){
+  .panel[open]{animation:panel .45s var(--salida)}
+  @keyframes panel{from{opacity:0;translate:0 1.5rem}}
   html{scroll-behavior:smooth}
   .cinta{animation:cinta 1.1s .15s var(--salida) backwards}
   @keyframes cinta{from{clip-path:polygon(1.1em 0,1.2em 0,.1em 100%,0 100%)}}
@@ -153,7 +193,7 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
 <header class="barra">
   <a class="marca" href="#contenido">Celestial Strokes</a>
   <nav aria-label="Secciones"><a href="#incluye">Qué incluye</a><a href="#modalidades">Modalidades y precios</a></nav>
-  <a class="boton" href="#modalidades">Reservar</a>
+  <button type="button" class="boton" data-abrir>Reservar</button>
 </header>
 
 <main id="contenido">
@@ -164,7 +204,7 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
       <p class="por">Online Masterclass 2027, <span>by Silvia Morales</span></p>
       <p class="promesa">Domina la técnica Hair Strokes de la mano de una campeona mundial, desde cualquier lugar del mundo.</p>
       <div class="accion">
-        <a class="boton" href="#modalidades">Reservar con $200 USD</a>
+        <button type="button" class="boton" data-abrir>Reservar con $200 USD</button>
         <p><strong>Primer lanzamiento: febrero 2027</strong><br>Cupos limitados, acceso internacional</p>
       </div>
     </div>
@@ -199,7 +239,7 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
         <h3>Modalidad 100% online</h3>
         <p class="precio"><s aria-label="Precio regular: $1.200 USD">Precio regular: $1.200 USD</s><strong>$850<small>USD</small></strong><span>Precio de lanzamiento</span></p>
         <div class="detalle"><p>Toda la formación online de 4 meses, desde cualquier lugar del mundo.</p></div>
-        <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20100%25%20online.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Reservar modalidad online</a>
+        <button type="button" class="boton" data-abrir="online">Reservar modalidad online</button>
       </article>
       <article class="plan">
         <h3>Modalidad híbrida</h3>
@@ -212,7 +252,7 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
           </ul>
           <p>La fecha presencial será establecida previamente por la máster.</p>
         </div>
-        <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20h%C3%ADbrida.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Reservar modalidad híbrida</a>
+        <button type="button" class="boton" data-abrir="hibrida">Reservar modalidad híbrida</button>
       </article>
     </div>
     <p class="reserva"><strong>Reserva tu espacio con solo $200 USD</strong> en cualquiera de las dos modalidades.</p>
@@ -225,12 +265,89 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
     <h2 id="t-cierre">¿Estás lista para llevar tu técnica al siguiente nivel?</h2>
     <p>Cuéntanos cuál modalidad deseas reservar y te compartiremos los pasos para formalizar tu inscripción.</p>
     <div class="botones">
-      <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20100%25%20online.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Quiero la modalidad online</a>
-      <a class="boton" target="_blank" rel="noopener" href="https://wa.me/50672906429?text=Hola%2C%20quiero%20reservar%20mi%20espacio%20en%20Celestial%20Strokes%20en%20la%20modalidad%20h%C3%ADbrida.%20%C2%BFMe%20comparten%20los%20pasos%20para%20inscribirme%3F">Quiero la modalidad híbrida</a>
+      <button type="button" class="boton" data-abrir="online">Quiero la modalidad online</button>
+      <button type="button" class="boton" data-abrir="hibrida">Quiero la modalidad híbrida</button>
     </div>
   </section>
 </main>
 
 <footer><span>Celestial Strokes, por Silvia Morales</span><span>Primer lanzamiento: febrero 2027</span></footer>
+<dialog class="panel" id="panel" aria-labelledby="t-panel">
+  <button type="button" class="cerrar" aria-label="Cerrar formulario"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17"/></svg></button>
+  <div>
+    <h2 id="t-panel" tabindex="-1">Reserva tu espacio</h2>
+    <form id="formulario" method="post" action="https://celestial-strokes-api.celestial-strokes.workers.dev/">
+      <p class="intro">Déjanos tus datos y te compartiremos los pasos para formalizar tu inscripción. Todos los campos son necesarios.</p>
+      <div class="campos">
+        <div class="campo"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" required maxlength="100" autocomplete="name"></div>
+        <div class="campo"><label for="pais">País</label><input id="pais" name="pais" required maxlength="60" autocomplete="country-name"></div>
+        <div class="campo"><label for="whatsapp">WhatsApp</label><input id="whatsapp" name="whatsapp" type="tel" required maxlength="30" autocomplete="tel" aria-describedby="a-whatsapp"><small id="a-whatsapp">Con código de país, por ejemplo +506</small></div>
+        <div class="campo"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" required maxlength="150" autocomplete="email" autocapitalize="none" spellcheck="false"></div>
+      </div>
+      <fieldset class="grupo"><legend>¿Qué modalidad deseas reservar?</legend><div class="opciones">
+        <label><input type="radio" name="modalidad" value="online" required>100% online, $850 USD</label>
+        <label><input type="radio" name="modalidad" value="hibrida">Híbrida, $1.150 USD</label>
+      </div></fieldset>
+      <fieldset class="grupo"><legend>¿Cuál es tu experiencia?</legend><div class="opciones">
+        <label><input type="radio" name="experiencia" value="desde cero" required>Empiezo desde 0</label>
+        <label><input type="radio" name="experiencia" value="con experiencia">Ya trabajo alguna técnica</label>
+      </div></fieldset>
+      <fieldset class="grupo tecnicas" id="tecnicas" hidden disabled><legend>¿En qué técnicas tienes experiencia?</legend><div class="opciones">
+        <label><input type="checkbox" name="tecnica" value="Microblading">Microblading</label>
+        <label><input type="checkbox" name="tecnica" value="Sombreado (powder brows)">Sombreado (powder brows)</label>
+        <label><input type="checkbox" name="tecnica" value="Hair Strokes con máquina">Hair Strokes con máquina</label>
+      </div><div class="campo"><label for="otra">Otra técnica (si no está en la lista)</label><input id="otra" name="otra" maxlength="150"></div></fieldset>
+      <div class="trampa" aria-hidden="true"><label>Sitio web<input name="sitio" tabindex="-1" autocomplete="off"></label></div>
+      <p class="aviso" id="aviso" role="alert" hidden>No pudimos guardar tus datos. Revisa tu conexión e inténtalo de nuevo, o escríbenos por <a href="https://wa.me/50672906429" target="_blank" rel="noopener">WhatsApp</a>.</p>
+      <button class="boton enviar">Enviar mis datos</button>
+      <p class="privado">Usaremos estos datos solo para contactarte sobre Celestial Strokes.</p>
+    </form>
+    <div class="listo" id="listo" hidden>
+      <p class="intro">Recibimos tus datos. Te compartiremos los pasos para formalizar tu inscripción.</p>
+      <button type="button" class="boton enviar" data-cerrar>Volver a la página</button>
+    </div>
+  </div>
+</dialog>
+<script>
+const panel = document.getElementById('panel'), form = document.getElementById('formulario'), titulo = document.getElementById('t-panel');
+const tecnicas = document.getElementById('tecnicas'), aviso = document.getElementById('aviso'), listo = document.getElementById('listo');
+const { whatsapp, otra } = form.elements;
+
+for (const b of document.querySelectorAll('[data-abrir]')) b.addEventListener('click', () => {
+  form.hidden = false; listo.hidden = aviso.hidden = true; titulo.textContent = 'Reserva tu espacio';
+  if (b.dataset.abrir) form.elements.modalidad.value = b.dataset.abrir;
+  panel.showModal();
+  panel.scrollTop = 0;
+  titulo.focus({ preventScroll: true });
+});
+for (const b of panel.querySelectorAll('.cerrar,[data-cerrar]')) b.addEventListener('click', () => panel.close());
+
+function revisar() {
+  tecnicas.hidden = tecnicas.disabled = form.elements.experiencia.value !== 'con experiencia';
+  const n = whatsapp.value.replace(/\D/g, '').length;
+  whatsapp.setCustomValidity(!whatsapp.value || (n >= 8 && n <= 15 && /^[+\d\s().-]+$/.test(whatsapp.value)) ? '' : 'Escribe el número con código de país, por ejemplo +506 8888 8888.');
+  otra.setCustomValidity(tecnicas.disabled || otra.value.trim() || tecnicas.querySelector(':checked') ? '' : 'Marca al menos una técnica o escribe otra.');
+}
+form.addEventListener('input', revisar);
+form.addEventListener('reset', () => setTimeout(revisar));
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const d = new FormData(form), datos = Object.fromEntries(d);
+  datos.tecnicas = [...d.getAll('tecnica'), (datos.otra ?? '').trim()].filter(Boolean).join(', ');
+  const boton = form.querySelector('.enviar');
+  boton.disabled = true; boton.textContent = 'Enviando…'; aviso.hidden = true;
+  try {
+    const r = await fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos), signal: AbortSignal.timeout(15000) });
+    if (!r.ok) throw new Error(r.status);
+    form.reset(); form.hidden = true; listo.hidden = false;
+    titulo.textContent = '¡Listo, gracias!'; panel.scrollTop = 0; titulo.focus({ preventScroll: true });
+  } catch {
+    aviso.hidden = false; aviso.scrollIntoView({ block: 'nearest' });
+  } finally {
+    boton.disabled = false; boton.textContent = 'Enviar mis datos';
+  }
+});
+revisar();
+</script>
 </body>
 </html>

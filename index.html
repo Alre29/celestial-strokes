@@ -142,6 +142,7 @@ html:has(.panel[open]){overflow:hidden;scrollbar-gutter:stable}
 .opciones input{flex:none;width:1.15rem;height:1.15rem;margin:0;accent-color:var(--rojo);outline:0}
 .opciones label:has(:checked) input{accent-color:var(--marfil)}
 .tecnicas .campo{margin-top:1rem}
+.tecnicas .opciones label:last-child{grid-column:1/-1}
 .trampa{position:absolute;left:-999rem}
 .aviso{margin-top:1.25rem;padding:.85rem 1rem;background:#f6d3cc;color:#74101c;font-weight:600;line-height:1.45}
 .enviar{width:100%;margin-top:1.75rem;background:var(--rojo);color:var(--marfil)}
@@ -297,7 +298,8 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
         <label><input type="checkbox" name="tecnica" value="Powder brows">Powder brows</label>
         <label><input type="checkbox" name="tecnica" value="Hair Strokes">Hair Strokes</label>
         <label><input type="checkbox" name="tecnica" value="Híbridas">Híbridas</label>
-      </div><div class="campo"><label for="otra">Otra técnica (si no está en la lista)</label><input id="otra" name="otra" maxlength="150"></div></fieldset>
+        <label><input type="checkbox" id="marca-otra">Otra técnica</label>
+      </div><div class="campo" id="campo-otra" hidden><label for="otra">¿Cuál?</label><input id="otra" name="otra" maxlength="150" disabled></div></fieldset>
       <div class="trampa" aria-hidden="true"><label>Sitio web<input name="sitio" tabindex="-1" autocomplete="off"></label></div>
       <p class="aviso" id="aviso" role="alert" hidden>No pudimos guardar tus datos. Revisa tu conexión e inténtalo de nuevo, o escríbenos por <a href="https://wa.me/50672906429" target="_blank" rel="noopener">WhatsApp</a>.</p>
       <button class="boton enviar">Enviar mis datos</button>
@@ -312,7 +314,7 @@ footer{padding:1.75rem var(--margen);border-top:1px solid #e2b48c40;color:var(--
 <script>
 const panel = document.getElementById('panel'), form = document.getElementById('formulario'), titulo = document.getElementById('t-panel');
 const tecnicas = document.getElementById('tecnicas'), aviso = document.getElementById('aviso'), listo = document.getElementById('listo');
-const { whatsapp, otra } = form.elements;
+const { whatsapp, otra } = form.elements, marcaOtra = document.getElementById('marca-otra');
 
 for (const b of document.querySelectorAll('[data-abrir]')) b.addEventListener('click', () => {
   form.hidden = false; listo.hidden = aviso.hidden = true; titulo.textContent = 'Reserva tu espacio';
@@ -327,7 +329,9 @@ function revisar() {
   tecnicas.hidden = tecnicas.disabled = form.elements.experiencia.value !== 'con experiencia';
   const n = whatsapp.value.replace(/\D/g, '').length;
   whatsapp.setCustomValidity(!whatsapp.value || (n >= 8 && n <= 15 && /^[+\d\s().-]+$/.test(whatsapp.value)) ? '' : 'Escribe el número con código de país, por ejemplo +506 8888 8888.');
-  otra.setCustomValidity(tecnicas.disabled || otra.value.trim() || tecnicas.querySelector(':checked') ? '' : 'Marca al menos una técnica o escribe otra.');
+  document.getElementById('campo-otra').hidden = otra.disabled = !marcaOtra.checked;
+  otra.setCustomValidity(otra.value.trim() ? '' : 'Escribe qué otra técnica trabajas.');
+  tecnicas.querySelector('input').setCustomValidity(tecnicas.querySelector(':checked') ? '' : 'Marca al menos una técnica.');
 }
 form.addEventListener('input', revisar);
 form.addEventListener('reset', () => setTimeout(revisar));
